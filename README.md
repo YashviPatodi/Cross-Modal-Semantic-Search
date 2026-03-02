@@ -1,8 +1,8 @@
 # Cross-Modal Semantic Search Engine
 
-AI-Powered Multi-Format Retrieval System (RAG Architecture)
+An AI-Powered Multi-Format Retrieval System (RAG Architecture)
 
-A production-style semantic search platform that enables context-aware retrieval across PDFs, images, audio, video, and text files using vector embeddings and similarity search.
+This is a production-style semantic search platform that enables context-aware retrieval across PDFs, images, audio, video, and text files using vector embeddings and similarity search.
 
 Unlike traditional keyword-based systems, this platform retrieves information based on semantic meaning and contextual similarity.
 
@@ -29,7 +29,7 @@ The system is modular, persistent, and optimized for efficient retrieval across 
 
 ## Architecture Overview
 
-Upload → Text Extraction → Chunking → Embedding Generation → FAISS Indexing → Semantic Search → Optional LLM Summary
+Upload → Text Extraction → Chunking → Embedding Generation → FAISS Indexing → Semantic Search → LLM Summary
 
 ### Core Components
 
@@ -82,4 +82,3 @@ Upload → Text Extraction → Chunking → Embedding Generation → FAISS Index
 Yashvi Patodi
 AI and Machine Learning
 
-This is already strong. We can now make it exceptional.
