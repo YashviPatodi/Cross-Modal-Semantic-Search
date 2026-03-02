@@ -80,5 +80,6 @@ Upload → Text Extraction → Chunking → Embedding Generation → FAISS Index
 ## Author
 
 Yashvi Patodi
+
 AI and Machine Learning
 
