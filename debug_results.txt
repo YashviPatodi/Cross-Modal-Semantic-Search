@@ -1,0 +1,28 @@
+Debugging allocation for ['AAPL', 'MSFT', 'GOOGL', 'AMZN', 'TSLA']...
+Data columns in optimizer.data: ['AAPL', 'MSFT', 'GOOGL', 'AMZN', 'TSLA']
+Original tickers list: ['AAPL', 'MSFT', 'GOOGL', 'AMZN', 'TSLA']
+
+Mean returns (Annualized):
+Ticker
+AAPL     0.153884
+MSFT     0.019916
+GOOGL    0.629145
+AMZN     0.041576
+TSLA     0.487972
+
+Max Sharpe Weights (paired with optimizer.tickers):
+AAPL: 0.2861
+MSFT: 0.0962
+GOOGL: 0.4000
+AMZN: 0.0000
+TSLA: 0.2177
+
+Max Sharpe Weights (paired with optimizer.data.columns):
+AAPL: 0.2861
+MSFT: 0.0962
+GOOGL: 0.4000
+AMZN: 0.0000
+TSLA: 0.2177
+
+Optimization success: True
+Optimization message: Optimization terminated successfully
